@@ -22,6 +22,8 @@ We will also be generating more initial coins than Bitcoin, So the currency can 
 + Immutable Smart Contracts not contained within UTXO  
 + Increased Block Size to 16mb - More Currency Units, More Transactions.  
 + Token based asset framework with metadata explorer  
++ Wallet Accounting Ability which enables you to split your wallet into sections of addresses  
 + A democratic community based improvement program  
 + AES-256 Encryptable Automatic Backup with Relocation to popular cloud hosting providers (One Drive, Dropbox, Google Drive, Amazon Cloud Drive)  
-+
+  
++ JSON API
