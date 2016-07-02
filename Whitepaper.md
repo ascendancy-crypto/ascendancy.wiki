@@ -26,4 +26,4 @@ We will also be generating more initial coins than Bitcoin, So the currency can 
 + A democratic community based improvement program  
 + AES-256 Encryptable Automatic Backup with Relocation to popular cloud hosting providers (One Drive, Dropbox, Google Drive, Amazon Cloud Drive)  
   
-+ JSON API
++ JSON-RPC API with functions for full wallet and account control
