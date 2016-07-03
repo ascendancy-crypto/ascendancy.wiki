@@ -34,6 +34,8 @@ Ethereum supports Smart Contracts, A very good idea first proposed by Nick Szabo
 
 > Smart contracts are pieces of code that live on the blockchain and execute commands exactly how they were told to. They can read other contracts, make decisions, send ether and execute other contracts. Contracts will exist and run as long as the whole network exists, and will only stop if they run out of gas or if they were programmed to self destruct.  
 
+Smart Contracts can be useful for a number of reasons. Especially when dealing with crypto-currencies.
+
 Recently Ethereum introduced "The DAO" (Decentralized Autonomous Organization), a code-based and leaderless investment mechanism. This has since caused issues and a hacker was able to gain 4% of total monetary supply.
 
 Ethereum seems to like to add cutting edge features to gain popularity, But as with "The DAO" it doesn't always work.
