@@ -42,14 +42,15 @@ Ethereum seems to like to add cutting edge features to gain popularity, But as w
 
 ### Ascendancy's View
 
-We can see the good and bad from the above crypto-currencies and we can also learn as a development team
+We can see the good and bad from the above crypto-currencies and we can also learn as a development team where we can improve and make a more robust and stable crypto-currency.
 
 ### Feature Set
 
 + CPU Mining Algorithm for Greener Mining  
-+ Increased Block Size to 16mb - More Currency Units, More Transactions.  
++ Increased Block Size to 16mb - More Currency Units, More Transactions. 
++ Smart Contacts with a [LUA](https://www.lua.org/about.html) based scripting 
 + Token based asset framework with metadata explorer  
 + Wallet Accounting Ability which enables you to split your wallet into sections of addresses  
++ JSON-RPC API with functions for full wallet and account control
 + A democratic community based improvement program  
 + AES-256 Encryptable Automatic Backup with Relocation to popular cloud hosting providers
-+ JSON-RPC API with functions for full wallet and account control
