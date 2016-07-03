@@ -62,6 +62,7 @@ Ascendancy will be able to be used by anyone who has competence with a computer 
 ### Roadmap of Ascendancy
 
 1. Gather a solid development team with experience with crypto-currency and blockchain technology.  
+
 2. IPO a small percentage of monetary units for development and to gain a good start on crypto-currency markets.  
 
 ### To Do
