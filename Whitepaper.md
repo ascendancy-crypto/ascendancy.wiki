@@ -48,9 +48,9 @@ We can see the good and bad from the above crypto-currencies and we can also lea
 
 + CPU Mining Algorithm for Greener Mining  
 + Increased Block Size to 16mb - More Currency Units, More Transactions. 
-+ Smart Contacts with a [LUA](https://www.lua.org/about.html) based scripting 
-+ Token based asset framework with metadata explorer  
-+ Wallet Accounting Ability which enables you to split your wallet into sections of addresses  
-+ JSON-RPC API with functions for full wallet and account control
-+ A democratic community based improvement program  
-+ AES-256 Encryptable Automatic Backup with Relocation to popular cloud hosting providers
++ Smart Contacts with [LUA](https://www.lua.org/about.html) based scripting.   
++ Token based asset framework with metadata explorer.  
++ Wallet Accounting Ability which enables you to split your wallet into sections of addresses.    
++ JSON-RPC API with functions for full wallet and account control.  
++ A democratic community based improvement program.    
++ AES-256 Encrypted Automatic Backup with Relocation to popular cloud hosting providers.  
