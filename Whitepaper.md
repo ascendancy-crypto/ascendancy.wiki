@@ -42,15 +42,33 @@ Ethereum seems to like to add cutting edge features to gain popularity, But as w
 
 ### Ascendancy's View
 
-We can see the good and bad from the above crypto-currencies and we can also learn as a development team where we can improve and make a more robust and stable crypto-currency.
+We can see the good and bad from the above crypto-currencies and we can also learn as a development team where we can improve and make a more robust and stable crypto-currency. Improvements will always be under democratic vote unless it has been classified as an Emergency Change.
+
+Ascendancy will be able to be used by anyone who has competence with a computer or smartphone, Its aim is to be simple, uncomplicated, smart and intuitive. With the ability to use advanced features if you need them.
 
 ### Feature Set
 
-+ CPU Mining Algorithm for Greener Mining  
-+ Increased Block Size to 16mb - More Currency Units, More Transactions. 
-+ Smart Contacts with [LUA](https://www.lua.org/about.html) based scripting.   
++ CPU Mining Algorithm for Greener Mining.    
++ Increased Block Size to 16mb.  
++ Increased confirmation time for a quicker network.  
++ Smart Contacts with [LUA](https://www.lua.org/about.html) based scripting. 
++ Continuous Payment Setup - An automated simple smart contract.
 + Token based asset framework with metadata explorer.  
 + Wallet Accounting Ability which enables you to split your wallet into sections of addresses.    
 + JSON-RPC API with functions for full wallet and account control.  
 + A democratic community based improvement program.    
 + AES-256 Encrypted Automatic Backup with Relocation to popular cloud hosting providers.  
+
+### Roadmap of Ascendancy
+
+1. Gather a solid development team with experience with crypto-currency and blockchain technology.  
+2. IPO a small percentage of monetary units for development and to gain a good start on crypto-currency markets.  
+
+### To Do
+
+a. Technical Information  
+b. Finish Roadmap  
+c. Hire Full Team
+d. Start Development
+
+
