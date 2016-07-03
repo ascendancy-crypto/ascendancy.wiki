@@ -19,7 +19,7 @@ We will also be generating more initial coins than Bitcoin, So the currency can 
 ### Current Alternatives
 
 1. Bitcoin  
-Bitcoin was the first 'popular' crypto-currency to come out in 2009, Create by an anonymous individual or organisation only known as Satoshi Nakamoto. Although the general idea and usage of Bitcoin is fantastic and took to the mainstream very well, It does have its problems and limits. 
+Bitcoin was the first 'popular' crypto-currency to come out in 2009, Create by an anonymous individual or organisation only known as Satoshi Nakamoto. Although the general idea and usage of Bitcoin is fantastic and took to the mainstream very well, It does have its problems and limits.
 
 These limits mainly reside around a fractured development team, complication of use and lack of initial currency units. This can only cause problems in the future as Bitcoin is already having problems when it comes to its small block size of 1mb.  
 
