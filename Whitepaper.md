@@ -51,6 +51,5 @@ We can see the good and bad from the above crypto-currencies and we can also lea
 + Token based asset framework with metadata explorer  
 + Wallet Accounting Ability which enables you to split your wallet into sections of addresses  
 + A democratic community based improvement program  
-+ AES-256 Encryptable Automatic Backup with Relocation to popular cloud hosting providers (One Drive, Dropbox, Google Drive, Amazon Cloud Drive)  
-  
++ AES-256 Encryptable Automatic Backup with Relocation to popular cloud hosting providers
 + JSON-RPC API with functions for full wallet and account control
