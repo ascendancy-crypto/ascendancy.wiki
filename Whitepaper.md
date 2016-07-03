@@ -18,14 +18,14 @@ We will also be generating more initial coins than Bitcoin, So the currency can 
 
 ### Current Alternatives
 
-1. Bitcoin  
-Bitcoin was the first 'popular' crypto-currency to come out in 2009, Create by an anonymous individual or organisation only known as Satoshi Nakamoto. Although the general idea and usage of Bitcoin is fantastic and took to the mainstream very well, It does have its problems and limits.
+#### Bitcoin  
+Bitcoin was the first 'popular' crypto-currency to come out in 2009, Create by an anonymous individual or organisation only known as Satoshi Nakamoto. Although the general idea and usage of Bitcoin is fantastic and took to the mainstream very well, It does have its problems and limits.  
 
 These limits mainly reside around a fractured development team, complication of use and lack of initial currency units. This can only cause problems in the future as Bitcoin is already having problems when it comes to its small block size of 1mb.  
 
 There is also the mining aspect, You need to have dedicated application-specific integrated circuit (ASIC) devices to start mining, these are cost
 
-2. Ethereum  
+#### Ethereum  
 Ethereum is a newer more promising crypto-currency for the future but it is not without its problems. From the start Ethereum was very complicated to use for an every day individual who just wants to access, accept and move funds.  
 
 Mining is similar to Bitcoin but has yet to reach the stage of ASIC devices, Mining is currently CPU and GPU (Graphics Card) only.  
